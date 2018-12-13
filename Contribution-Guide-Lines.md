@@ -8,8 +8,7 @@ Example: _85734-adding-missing-util_
 # How to write a commit message?
 
 ## Type 
-
-**Please use one of the following:**
+Use one of the following:
 * feat: A new feature 
 * fix: A bug fix
 * docs: Documentation only changes
