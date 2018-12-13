@@ -1,4 +1,4 @@
-# How to create a branch?
+# How to name a branch?
 
 The branch name should follow the following pattern: **issueNumber-issueTitle**
 
