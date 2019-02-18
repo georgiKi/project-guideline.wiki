@@ -1,1 +1,1 @@
-Welcome to the angular-blueprint wiki!
+Welcome to the project-guideline wiki!
